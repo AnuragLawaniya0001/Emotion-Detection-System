@@ -7,7 +7,7 @@ import os
 IMG_WIDTH = 48
 IMG_HEIGHT = 48
 COLOR_MODE = "grayscale"
-MODEL_PATH = fr"C:\Users\Anurag Lawaniya\Desktop\updating projects\emotion\emotion_detection_model.keras"
+MODEL_PATH = fr"model.keras"
 emotion_labels = ['Angry', 'Disgust', 'Fear', 'Happy', 'Neutral', 'Sad', 'Surprise']
 
 
@@ -50,7 +50,7 @@ def prepare_image_for_prediction(image_path, img_width, img_height, color_mode):
 
     return img
 
-sample_image_path = fr"E:\phone data\phone data\Amer fort\Instagram\IMG_16687726318597744.jpg" 
+sample_image_path = fr"IMG_16687726318597744.jpg" 
 
 print(f"\nPreparing image for prediction: {sample_image_path}")
 processed_image = prepare_image_for_prediction(sample_image_path, IMG_WIDTH, IMG_HEIGHT, COLOR_MODE)

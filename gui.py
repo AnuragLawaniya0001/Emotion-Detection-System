@@ -10,7 +10,7 @@ import os
 IMG_WIDTH = 48
 IMG_HEIGHT = 48
 COLOR_MODE = "grayscale" 
-MODEL_PATH = fr"C:\Users\Anurag Lawaniya\Desktop\updating projects\emotion\emotion_detection_model.keras" 
+MODEL_PATH = fr"model.keras" 
 
 EMOTIONS_LIST = ["Angry", "Disgust", "Fear", "Happy", "Neutral", "Sad", "Surprise"]
 

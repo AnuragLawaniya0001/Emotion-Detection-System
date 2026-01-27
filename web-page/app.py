@@ -10,7 +10,7 @@ IMG_WIDTH = 48
 IMG_HEIGHT = 48
 UPLOAD_FOLDER = "static/uploads"
 
-MODEL_PATH = r"C:\Users\Anurag Lawaniya\Desktop\updating projects\emotion\web-page\emotion_detection_model.keras"
+MODEL_PATH = fr"model.keras"
 
 emotion_labels = ['Angry', 'Disgust', 'Fear', 'Happy', 'Neutral', 'Sad', 'Surprise']
 
