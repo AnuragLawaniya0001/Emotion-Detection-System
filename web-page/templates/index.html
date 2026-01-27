@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Emotion Detection System</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+            font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .card {
+            background: #ffffff;
+            width: 420px;
+            padding: 30px;
+            border-radius: 16px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+            text-align: center;
+        }
+
+        h1 {
+            margin-top: 0;
+            margin-bottom: 20px;
+            color: #2d3748;
+            font-size: 26px;
+        }
+
+        form {
+            margin-bottom: 20px;
+        }
+
+        input[type="file"] {
+            width: 100%;
+            padding: 10px;
+            border: 2px dashed #cbd5e0;
+            border-radius: 10px;
+            cursor: pointer;
+            background: #f7fafc;
+        }
+
+        button {
+            margin-top: 15px;
+            width: 100%;
+            padding: 12px;
+            font-size: 16px;
+            font-weight: bold;
+            color: #ffffff;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 20px rgba(102, 126, 234, 0.4);
+        }
+
+        .image-preview {
+            margin-top: 20px;
+        }
+
+        .image-preview img {
+            max-width: 100%;
+            border-radius: 12px;
+            border: 2px solid #e2e8f0;
+        }
+
+        .result {
+            margin-top: 20px;
+            padding: 12px;
+            border-radius: 10px;
+            background: #edf2f7;
+            font-size: 18px;
+            font-weight: bold;
+            color: #2b6cb0;
+        }
+
+        .confidence {
+            display: block;
+            margin-top: 6px;
+            font-size: 14px;
+            color: #4a5568;
+        }
+
+        .error {
+            margin-top: 20px;
+            padding: 12px;
+            border-radius: 10px;
+            background: #fed7d7;
+            color: #c53030;
+            font-weight: bold;
+        }
+
+        footer {
+            margin-top: 20px;
+            font-size: 12px;
+            color: #a0aec0;
+        }
+    </style>
+</head>
+<body>
+
+<div class="card">
+    <h1>😊 Emotion Detection</h1>
+
+    <form method="POST" enctype="multipart/form-data">
+        <input type="file" name="image" required>
+        <button type="submit">Detect Emotion</button>
+    </form>
+
+    {% if image %}
+        <div class="image-preview">
+            <img src="{{ image }}" alt="Uploaded Image">
+        </div>
+    {% endif %}
+
+    {% if emotion %}
+        <div class="result">
+            Emotion: {{ emotion }}
+            <span class="confidence">
+                Confidence: {{ confidence }}%
+            </span>
+        </div>
+    {% endif %}
+
+    {% if error %}
+        <div class="error">
+            {{ error }}
+        </div>
+    {% endif %}
+
+    <footer>
+        Deep Learning • OpenCV • Flask
+    </footer>
+</div>
+
+</body>
+</html>
