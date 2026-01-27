@@ -1,6 +1,6 @@
 flask
 numpy 
-tensorflow-cpu==2.15.0
+tensorflow
 opencv-python-headless
 pillow
 gunicorn
