@@ -1,9 +1,6 @@
 flask
 numpy 
-pandas
-matplotlib
 tensorflow
-thinker
 opencv-python
-scikit-learn
 pillow
+gunicorn
