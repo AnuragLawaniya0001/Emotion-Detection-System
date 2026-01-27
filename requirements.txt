@@ -6,4 +6,4 @@ tensorflow
 thinker
 opencv-python
 scikit-learn
-PIL
+pillow
